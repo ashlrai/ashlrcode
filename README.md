@@ -8,7 +8,7 @@
 [![Runtime](https://img.shields.io/badge/runtime-Bun-black)]()
 [![License](https://img.shields.io/badge/license-MIT-green)]()
 
-**45+ tools | 18 skills | 42+ slash commands | 6 providers**
+[Project site](https://ashlr.ai/ashlrcode) · [AshlrAI open-source ecosystem](https://github.com/ashlrai#the-open-source-ecosystem)
 
 ---
 
