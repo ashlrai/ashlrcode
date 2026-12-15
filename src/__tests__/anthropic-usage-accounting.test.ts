@@ -66,7 +66,7 @@ async function runFixture(scenario: Scenario): Promise<FixtureResult> {
     };
     const { ProviderRouter } = await import('./src/providers/router.ts');
     const router = new ProviderRouter({ primary: {
-      provider: 'anthropic', apiKey: 'sk-ant-synthetic-fixture-not-a-real-key',
+      provider: 'anthropic', apiKey: 'synthetic-fixture-not-a-real-key',
       model: 'claude-sonnet-4-6', baseURL: 'https://anthropic-fixture.invalid'
     }});
     router.costTracker.budgetUSD = 0.001;
