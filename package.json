@@ -1,9 +1,8 @@
 {
   "name": "ashlrcode",
   "version": "2.1.0",
-  "description": "Multi-provider AI coding agent CLI — 45 tools, 40 commands, autonomous mode, verification agent, multi-agent coordination",
+  "description": "Multi-provider AI coding agent CLI \u2014 45 tools, 40 commands, autonomous mode, verification agent, multi-agent coordination",
   "type": "module",
-  "private": false,
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -52,10 +51,10 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.82.0",
-    "@ashlr/auth": "file:../ashlr-auth",
-    "@ashlr/config": "file:../ashlr-config",
-    "@ashlr/cost": "file:../ashlr-cost",
-    "@ashlr/core-efficiency": "file:../ashlr-core-efficiency",
+    "@ashlr/auth": "workspace:*",
+    "@ashlr/config": "workspace:*",
+    "@ashlr/core-efficiency": "^0.3.0",
+    "@ashlr/cost": "workspace:*",
     "chalk": "^5.6.2",
     "fast-glob": "^3.3.3",
     "ink": "^6.8.0",
@@ -66,5 +65,11 @@
   },
   "optionalDependencies": {
     "puppeteer": "^24.0.0"
-  }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "workspaces": [
+    "packages/*"
+  ]
 }
