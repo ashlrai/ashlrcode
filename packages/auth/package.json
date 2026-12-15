@@ -1,0 +1,56 @@
+{
+  "name": "@ashlr/auth",
+  "version": "0.1.0",
+  "description": "Auditable auth/crypto layer for the Ashlr toolchain \u2014 AES-256-GCM envelopes, HMAC state signing, OAuth 2.0 PKCE, Hono bearer middleware, Next.js session middleware.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./*": "./src/*/index.ts",
+    "./*.ts": "./src/*/index.ts"
+  },
+  "files": [
+    "dist",
+    "src",
+    "MIGRATION.md",
+    "README.md"
+  ],
+  "keywords": [
+    "ashlr",
+    "auth",
+    "oauth",
+    "pkce",
+    "aes-256-gcm",
+    "hono",
+    "nextjs"
+  ],
+  "engines": {
+    "bun": ">=1.0",
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ashlrai/ashlr-auth.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ashlrai/ashlr-auth/issues"
+  },
+  "homepage": "https://github.com/ashlrai/ashlr-auth#readme",
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "hono": ">=4.0.0",
+    "next": ">=14.0.0"
+  },
+  "peerDependenciesMeta": {
+    "hono": {
+      "optional": true
+    },
+    "next": {
+      "optional": true
+    }
+  },
+  "types": "./src/index.ts"
+}
