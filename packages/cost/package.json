@@ -1,0 +1,39 @@
+{
+  "name": "@ashlr/cost",
+  "version": "0.1.0",
+  "description": "Unified cost/pricing/budget primitives for the ashlr fleet \u2014 single source of truth across providers.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./*": "./src/*.ts",
+    "./*.ts": "./src/*.ts"
+  },
+  "files": [
+    "dist",
+    "src",
+    "MIGRATION.md",
+    "README.md"
+  ],
+  "keywords": [
+    "claude-code",
+    "anthropic",
+    "cost",
+    "pricing",
+    "budget",
+    "token-efficiency"
+  ],
+  "engines": {
+    "bun": ">=1.0",
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ashlrai/ashlr-cost.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "types": "./src/index.ts"
+}
