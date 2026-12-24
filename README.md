@@ -8,7 +8,7 @@
 [![Runtime](https://img.shields.io/badge/runtime-Bun-black)]()
 [![License](https://img.shields.io/badge/license-MIT-green)]()
 
-[Project site](https://ashlr.ai/ashlrcode) · [AshlrAI open-source ecosystem](https://github.com/ashlrai#the-open-source-ecosystem)
+[Project site](https://ashlr.ai/ashlrcode) · [AshlrAI open-source ecosystem](https://github.com/ashlrai#the-open-source-ecosystem) · [Spool engineering workbench](https://github.com/ashlrai/spool)
 
 ---
 
